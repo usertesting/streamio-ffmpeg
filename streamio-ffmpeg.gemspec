@@ -16,4 +16,9 @@ Gem::Specification.new do |s|
   s.add_development_dependency("rake", "~> 10.1")
 
   s.files        = Dir.glob("lib/**/*") + %w(README.md LICENSE CHANGELOG)
+
+  s.metadata = {
+    "allowed_push_host" => "https://rubygems.pkg.github.com/UserTestingEnterprise",
+    "source_code_uri"   => "https://github.com/usertesting/streamio-ffmpeg"
+  }
 end

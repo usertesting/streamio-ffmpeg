@@ -1,6 +1,9 @@
-== Master
+== 1.0.0.ut1 2026-12-15
+
+UserTesting build of 1.0.0 plus the changes below, published to UserTestingEnterprise GitHub Packages.
 
 New:
+* Transcoder accepts pre_raw_options, placed before -i (input options such as -ss)
 * Support watermarking (thanks smoothdvd)
 
 Improvements:
